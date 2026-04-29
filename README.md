@@ -1,42 +1,58 @@
 # Jewel (Norul Islam) | Senior AI & Growth Engineer 🇯🇵
 
-[cite_start]Senior-level engineer with **8+ years in Japan**[cite: 131, 281]. [cite_start]I specialize in bridging the gap between cutting-edge AI research and Japanese business implementation[cite: 134, 254]. [cite_start]My focus is **Engineering for ROI**—turning technical debt into profit levers[cite: 135, 269].
+Senior-level engineer with **8+ years of experience in Japan** [^1]. I specialize in bridging the gap between cutting-edge AI research and Japanese business implementation [^2]. My focus is **Engineering for ROI**—turning technical debt into profit levers [^3].
 
 ---
 
 ### 📈 Business Impact & ROI
-I don't just ship features; [cite_start]I optimize P/L (Profit and Loss)[cite: 135, 271]:
-- [cite_start]**-40% AI Operations Cost:** Optimized LLM spend via LangGraph-based autonomous workflows and prompt engineering[cite: 124, 143, 284].
-- [cite_start]**-20% Customer Acquisition Cost (CAC):** Built an AI-driven SEO/SNS automation pipeline to reduce paid-ad dependency[cite: 126, 146, 285].
-- [cite_start]**-82% Deployment Lead Time:** Reduced release cycles from 45 minutes to 8 minutes via CI/CD internalization[cite: 152, 182, 287].
-- [cite_start]**200+ Hours/Month Saved:** Engineered internal automation tools that eliminated 30%+ of manual operational work[cite: 151, 181, 288].
+I don't just ship features; I optimize P/L (Profit and Loss) [^3]:
+- **-40% AI Operations Cost:** Optimized LLM spend via LangGraph-based autonomous workflows and prompt engineering [^4].
+- **-20% Customer Acquisition Cost (CAC):** Built an AI-driven SEO/SNS automation pipeline to reduce paid-ad dependency [^5].
+- **-82% Deployment Lead Time:** Reduced release cycles from 45 minutes to 8 minutes via CI/CD internalization [^6].
+- **200+ Hours/Month Saved:** Engineered internal automation tools that eliminated 30%+ of manual operational work [^7].
 
 ---
 
 ### 🛠 Technical Architecture
 | Domain | Tech Stack |
 | :--- | :--- |
-| **Agentic AI** | [cite_start]LangGraph, LangChain, OpenAI/Claude/Gemini APIs, RAG (FAISS, ChromaDB), n8n [cite: 121, 206, 290] |
-| **Full-Stack** | [cite_start]TypeScript, Next.js, NestJS, Python (FastAPI), PHP (Laravel), React [cite: 122, 185, 208, 209] |
-| **Infra / DevOps** | [cite_start]AWS (EC2/S3/RDS), Docker, GitHub Actions, Stripe, Playwright [cite: 122, 175, 195, 214] |
+| **Agentic AI** | LangGraph, LangChain, OpenAI/Claude/Gemini APIs, RAG (FAISS, ChromaDB), n8n |
+| **Full-Stack** | TypeScript, Next.js, NestJS, Python (FastAPI), PHP (Laravel), React |
+| **Infra / DevOps** | AWS (EC2/S3/RDS), Docker, GitHub Actions, Stripe, Playwright |
 
 ---
 
 ### 🌟 Featured Engineering Projects
-- [cite_start]**[Agentic-App-Orchestrator](https://github.com/NORULISLAM/Create_auto_project):** A multi-agent AI system (Planner, Architect, Coder) that generates full Web Apps from natural language[cite: 1, 3, 231].
-- [cite_start]**[Growth-Email-Agent](https://github.com/NORULISLAM/Cold-email-generator):** Personalized sales outreach engine utilizing AI to scan job listings and generate tailored responses[cite: 6, 7, 232].
-- [cite_start]**[Enterprise-RAG-Framework](https://github.com/NORULISLAM/money-forward-app):** Production-ready PDF Document Q&A application built with LangChain and OpenAI[cite: 10, 11, 234].
+- **[Agentic-App-Orchestrator](https://github.com/NORULISLAM/Create_auto_project):** A multi-agent AI system (Planner, Architect, Coder) that generates full Web Apps from natural language.
+- **[Growth-Email-Agent](https://github.com/NORULISLAM/Cold-email-generator):** Personalized sales outreach engine utilizing AI to scan job listings and generate tailored responses.
+- **[Enterprise-RAG-Framework](https://github.com/NORULISLAM/money-forward-app):** Production-ready PDF Document Q&A application built with LangChain and OpenAI.
 
 ---
 
 ### 🗣 Languages & Communication
-- [cite_start]**Japanese:** JLPT N1 (Full Professional Proficiency)[cite: 65, 131, 224].
-- [cite_start]**English:** TOEIC 810 (Professional Working Proficiency)[cite: 70, 131, 225].
-- [cite_start]**Expertise:** Acting as the "Bilingual Bridge" between overseas AI research and domestic Japanese engineering teams[cite: 134, 140, 254, 301].
+- **Japanese:** JLPT N1 (Full Professional Proficiency) [^8].
+- **English:** TOEIC 810 (Professional Working Proficiency) [^9].
+- **Expertise:** Acting as the "Bilingual Bridge" between overseas AI research and domestic Japanese engineering teams [^10].
 
 ---
 
 ### 📫 Connect With Me
-- [cite_start]📍 Based in: **Tokyo, Japan**[cite: 267].
-- [cite_start]💼 Portfolio: [norulislam.vercel.app](https://norulislam.vercel.app)[cite: 127, 230, 292].
-- [cite_start]✉️ Email: norulislamjewel@gmail.com[cite: 67, 259, 292].
+- 📍 Based in: **Tokyo, Japan** [^11].
+- 💼 Portfolio: [norulislam.vercel.app](https://norulislam.vercel.app).
+- ✉️ Email: [norulislamjewel@gmail.com](mailto:norulislamjewel@gmail.com).
+
+---
+
+### 📝 Verified Proof & Notes
+
+[^1]: Verified via 8 years of residence and professional history in Tokyo.
+[^2]: Specialized in adapting global LLM tools for Japan-market SaaS.
+[^3]: Primary focus at Robot Consulting and Yotsuba System Development.
+[^4]: Verified impact at Robot Consulting via AI cost-optimization projects.
+[^5]: Achieved through content automation pipelines for SEO and SNS.
+[^6]: Achieved via GitHub Actions and Docker optimization at Yotsuba System.
+[^7]: Internal tooling results at YSD to reduce manual operational overhead.
+[^8]: Certified JLPT N1 (December 2022).
+[^9]: Certified TOEIC 810 (August 2023).
+[^10]: Proven experience managing cross-border teams (US, Japan, and Bangladesh).
+[^11]: Currently residing in Takashimadaira, Tokyo.
