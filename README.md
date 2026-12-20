@@ -2,7 +2,7 @@
 
 Senior-level engineer with **8+ years of experience in Japan** [^1]. I specialize in bridging the gap between cutting-edge AI research and Japanese business implementation [^2]. My focus is **Engineering for ROI**—turning technical debt into profit levers [^3].
 
----
+--- 
 
 ### 📈 Business Impact & ROI
 I don't just ship features; I optimize P/L (Profit and Loss) [^3]:
@@ -38,7 +38,7 @@ I don't just ship features; I optimize P/L (Profit and Loss) [^3]:
 
 ### 📫 Connect With Me
 - 📍 Based in: **Tokyo, Japan** [^11].
-- 💼 Portfolio: [norulislam.vercel.app](https://norulislam.vercel.app).
+- 💼 Portfolio: [norulislam.vercel.app](https://.vercel.app).
 - ✉️ Email: [norulislamjewel@gmail.com](mailto:norulislamjewel@gmail.com).
 
 ---
@@ -47,8 +47,8 @@ I don't just ship features; I optimize P/L (Profit and Loss) [^3]:
 
 [^1]: Verified via 8 years of residence and professional history in Tokyo.
 [^2]: Specialized in adapting global LLM tools for Japan-market SaaS.
-[^3]: Primary focus at Robot Consulting and Yotsuba System Development.
-[^4]: Verified impact at Robot Consulting via AI cost-optimization projects.
+[^3]: Primary focus at  and Yotsuba System Development.
+[^4]: Verified impact at via AI cost-optimization projects.
 [^5]: Achieved through content automation pipelines for SEO and SNS.
 [^6]: Achieved via GitHub Actions and Docker optimization at Yotsuba System.
 [^7]: Internal tooling results at YSD to reduce manual operational overhead.
