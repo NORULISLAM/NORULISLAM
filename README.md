@@ -38,7 +38,7 @@ I don't just ship features; I optimize P/L (Profit and Loss) [^3]:
 
 ### 📫 Connect With Me
 - 📍 Based in: **Tokyo, Japan** [^11].
-- 💼 Portfolio: [norulislam.vercel.app](https://.vercel.app).
+- 💼 Portfolio: [.vercel.app](https://.vercel.app).
 - ✉️ Email: [norulislamjewel@gmail.com](mailto:norulislamjewel@gmail.com).
 
 ---
